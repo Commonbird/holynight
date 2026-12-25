@@ -1,0 +1,2168 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12 คืนศักดิ์สิทธิ์แห่งคริสต์มาส | The 12 Sacred Nights</title>
+    
+    <!-- Google Fonts: Noto Serif Thai, Prompt, Sarabun -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@400;500;600;700&family=Prompt:wght@300;400;500;600&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Noto Serif Thai"', 'serif'],
+                        display: ['"Prompt"', 'sans-serif'],
+                        body: ['"Sarabun"', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: '#0c1324',
+                        pine: '#142c24',
+                        burgundy: '#6e1d27',
+                        parchment: '#f5ebd6',
+                        parchmentDark: '#e6d3b1',
+                        fireGold: '#ffb347',
+                        fireOrange: '#ff6b1a',
+                        woodDark: '#2c1810',
+                        woodMid: '#4a291b',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Base Cozy Winter Theme */
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background: radial-gradient(ellipse at bottom, #26140e 0%, #101829 55%, #070b14 100%);
+            color: #f5ebd6;
+            min-height: 100vh;
+            overflow-x: hidden;
+            margin: 0;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(12, 19, 36, 0.6);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(217, 155, 78, 0.4);
+            border-radius: 999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(217, 155, 78, 0.7);
+        }
+
+        /* Fairy Lights Twinkle */
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.45; transform: scale(0.92); filter: drop-shadow(0 0 4px currentColor); }
+            50% { opacity: 1; transform: scale(1.12); filter: drop-shadow(0 0 12px currentColor); }
+        }
+        .fairy-bulb {
+            animation: twinkle 2.8s ease-in-out infinite;
+        }
+
+        /* Fireplace Ambient Glow & Flames */
+        @keyframes fireFlicker {
+            0%, 100% { opacity: 0.55; transform: scale(1); }
+            25% { opacity: 0.72; transform: scale(1.04); }
+            50% { opacity: 0.48; transform: scale(0.97); }
+            75% { opacity: 0.68; transform: scale(1.02); }
+        }
+        .fire-glow {
+            background: radial-gradient(circle at 50% 100%, rgba(255, 115, 29, 0.38) 0%, rgba(255, 166, 61, 0.14) 35%, rgba(0, 0, 0, 0) 70%);
+            animation: fireFlicker 3.2s ease-in-out infinite;
+        }
+
+        @keyframes flameDance {
+            0%, 100% { transform: scaleY(1) scaleX(1) skewX(-2deg); }
+            33% { transform: scaleY(1.16) scaleX(0.92) skewX(3deg); }
+            66% { transform: scaleY(0.92) scaleX(1.06) skewX(-4deg); }
+        }
+        .flame-main {
+            transform-origin: bottom center;
+            animation: flameDance 1.6s ease-in-out infinite;
+        }
+        .flame-left {
+            transform-origin: bottom center;
+            animation: flameDance 1.3s ease-in-out infinite 0.2s;
+        }
+        .flame-right {
+            transform-origin: bottom center;
+            animation: flameDance 1.8s ease-in-out infinite 0.5s;
+        }
+
+        /* Parchment Texture */
+        .parchment-card {
+            background: linear-gradient(145deg, #fbf3e4 0%, #f1e1c2 60%, #e6cfa6 100%);
+            color: #3a2314;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35), inset 0 0 18px rgba(139, 90, 43, 0.16);
+            border: 1px solid rgba(180, 134, 72, 0.45);
+        }
+
+        /* Folded Paper Slip in Tray */
+        .folded-paper {
+            background: linear-gradient(135deg, #fdf6e7 0%, #ebd6b0 52%, #dfc395 100%);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+            border: 1px solid #c9a672;
+            transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease;
+            position: relative;
+        }
+        .folded-paper::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(120, 78, 35, 0.08) 49%, rgba(90, 55, 20, 0.18) 50%, rgba(255, 255, 255, 0.2) 51%, transparent 100%);
+            pointer-events: none;
+            border-radius: inherit;
+        }
+        .folded-paper:hover {
+            transform: translateY(-10px) scale(1.07) rotate(0deg) !important;
+            box-shadow: 0 14px 28px rgba(255, 179, 71, 0.35), 0 0 18px rgba(255, 195, 100, 0.45);
+            z-index: 30 !important;
+        }
+
+        /* Wax Seal */
+        .wax-seal {
+            background: radial-gradient(circle at 35% 35%, #b82937 0%, #7d1520 65%, #4f0a12 100%);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.45), inset 0 1px 2px rgba(255,180,180,0.4);
+        }
+
+        /* Wooden Tray */
+        .wooden-tray {
+            background: radial-gradient(ellipse at center, #462517 0%, #2e170d 72%, #1d0e07 100%);
+            border: 6px solid #5c3320;
+            box-shadow:
+                0 20px 50px rgba(0, 0, 0, 0.65),
+                inset 0 8px 25px rgba(0, 0, 0, 0.7),
+                0 0 0 2px rgba(217, 160, 82, 0.25);
+        }
+
+        /* Folding Animation */
+        @keyframes foldTop {
+            0% { transform: perspective(600px) rotateX(0deg); }
+            100% { transform: perspective(600px) rotateX(-175deg); }
+        }
+        @keyframes shuffleOrbit {
+            0% { transform: translate(0, 0) rotate(0deg) scale(1); }
+            25% { transform: translate(var(--tx1), var(--ty1)) rotate(var(--r1)) scale(0.92); }
+            55% { transform: translate(var(--tx2), var(--ty2)) rotate(var(--r2)) scale(1.04); }
+            85% { transform: translate(var(--tx3), var(--ty3)) rotate(var(--r3)) scale(0.96); }
+            100% { transform: translate(0, 120px) rotate(var(--r4)) scale(0.75); opacity: 0; }
+        }
+        .animate-shuffle {
+            animation: shuffleOrbit 1.7s cubic-bezier(0.45, 0.05, 0.55, 0.95) forwards;
+        }
+
+        /* Destruction Animations */
+        @keyframes burnPaper {
+            0% { transform: translateY(0) scale(1); filter: brightness(1); opacity: 1; }
+            25% { transform: translateY(45px) scale(0.98); filter: brightness(1.15) sepia(0.4) drop-shadow(0 0 18px #ff5500); opacity: 1; }
+            55% { transform: translateY(95px) scale(0.88) rotate(-4deg); filter: brightness(0.45) contrast(1.6) drop-shadow(0 0 28px #ff3300); opacity: 0.95; }
+            80% { transform: translateY(130px) scale(0.65) rotate(6deg); filter: brightness(0.15) contrast(2) drop-shadow(0 0 16px #ff7700); opacity: 0.5; }
+            100% { transform: translateY(160px) scale(0.3); filter: brightness(0); opacity: 0; }
+        }
+        .anim-burn {
+            animation: burnPaper 2.1s ease-in forwards;
+        }
+
+        @keyframes tearLeft {
+            0% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+            30% { transform: translate(-24px, -6px) rotate(-10deg); opacity: 1; }
+            100% { transform: translate(-110px, 160px) rotate(-52deg); opacity: 0; }
+        }
+        @keyframes tearRight {
+            0% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+            30% { transform: translate(24px, 6px) rotate(10deg); opacity: 1; }
+            100% { transform: translate(115px, 170px) rotate(48deg); opacity: 0; }
+        }
+        @keyframes scrapFall {
+            0% { transform: translate(0, 0) rotate(0deg) scale(1); opacity: 1; }
+            100% { transform: translate(var(--sx), var(--sy)) rotate(var(--sr)) scale(0.5); opacity: 0; }
+        }
+        .anim-tear-left { animation: tearLeft 1.4s cubic-bezier(0.4, 0, 0.6, 1) forwards; }
+        .anim-tear-right { animation: tearRight 1.4s cubic-bezier(0.4, 0, 0.6, 1) forwards; }
+        .anim-scrap { animation: scrapFall 1.35s ease-in forwards; }
+
+        @keyframes crumpleBall {
+            0% { transform: scale(1) rotate(0deg); border-radius: 12px; }
+            25% { transform: scale(0.75, 0.85) rotate(-12deg); border-radius: 30% 60% 40% 70%; }
+            50% { transform: scale(0.52, 0.56) rotate(18deg); border-radius: 50% 42% 58% 46%; }
+            100% { transform: scale(0.42) rotate(-25deg); border-radius: 48% 52% 45% 55%; }
+        }
+        @keyframes tossArc {
+            0% { transform: translate(0, 0) scale(0.42) rotate(0deg); opacity: 1; }
+            45% { transform: translate(95px, -110px) scale(0.38) rotate(180deg); opacity: 1; }
+            85% { transform: translate(180px, 60px) scale(0.32) rotate(340deg); opacity: 0.9; }
+            100% { transform: translate(190px, 115px) scale(0.25) rotate(400deg); opacity: 0; }
+        }
+        @keyframes binShake {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(4px) rotate(-5deg); }
+            50% { transform: translateY(-2px) rotate(5deg); }
+            75% { transform: translateY(2px) rotate(-3deg); }
+        }
+        .anim-crumple { animation: crumpleBall 0.65s ease-in-out forwards; }
+        .anim-toss { animation: tossArc 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards; }
+        .anim-bin-shake { animation: binShake 0.45s ease-in-out; }
+
+        /* 3D Unfold for Final Wish */
+        @keyframes unfoldReveal {
+            0% { transform: perspective(900px) rotateX(75deg) scale(0.55); opacity: 0; filter: brightness(1.6); }
+            55% { transform: perspective(900px) rotateX(-8deg) scale(1.03); opacity: 1; filter: brightness(1.1); }
+            100% { transform: perspective(900px) rotateX(0deg) scale(1); opacity: 1; filter: brightness(1); }
+        }
+        .anim-unfold {
+            animation: unfoldReveal 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        /* Candle Flame in Progress Bar */
+        @keyframes miniFlame {
+            0%, 100% { transform: scaleY(1) rotate(-3deg); opacity: 0.9; }
+            50% { transform: scaleY(1.25) rotate(3deg); opacity: 1; }
+        }
+        .mini-candle-flame {
+            animation: miniFlame 1.1s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+
+        /* Gemini Neon Credit Badge Glow */
+        @keyframes geminiNeonPulse {
+            0%, 100% {
+                box-shadow:
+                    0 0 8px rgba(56, 189, 248, 0.45),
+                    0 0 18px rgba(168, 85, 247, 0.3),
+                    inset 0 0 10px rgba(56, 189, 248, 0.16);
+                border-color: rgba(125, 211, 252, 0.65);
+            }
+            50% {
+                box-shadow:
+                    0 0 12px rgba(56, 189, 248, 0.8),
+                    0 0 26px rgba(192, 132, 252, 0.55),
+                    inset 0 0 14px rgba(192, 132, 252, 0.25);
+                border-color: rgba(216, 180, 254, 0.9);
+            }
+        }
+        .gemini-neon-badge {
+            background: rgba(15, 23, 42, 0.78);
+            border: 1px solid rgba(125, 211, 252, 0.65);
+            animation: geminiNeonPulse 2.8s ease-in-out infinite;
+        }
+        .gemini-neon-badge:hover {
+            box-shadow:
+                0 0 16px rgba(56, 189, 248, 0.95),
+                0 0 34px rgba(192, 132, 252, 0.75),
+                inset 0 0 16px rgba(56, 189, 248, 0.3);
+        }
+        .gemini-neon-text {
+            color: #e0f2fe;
+            text-shadow:
+                0 0 6px rgba(56, 189, 248, 0.9),
+                0 0 14px rgba(129, 140, 248, 0.75),
+                0 0 24px rgba(232, 121, 249, 0.55);
+        }
+        .gemini-neon-icon {
+            filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.95)) drop-shadow(0 0 12px rgba(192, 132, 252, 0.7));
+        }
+    </style>
+</head>
+<body class="relative selection:bg-amber-500/30 selection:text-amber-100">
+
+    <!-- Background Atmosphere Canvas (Snow, Embers, Magic Sparkles) -->
+    <canvas id="atmosphereCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+    <!-- Warm Fireplace Ambient Room Glow -->
+    <div class="fixed inset-x-0 bottom-0 h-72 fire-glow pointer-events-none z-0"></div>
+
+    <!-- Decorative Cozy Fireplace at Bottom Center -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-80 sm:w-96 h-28 pointer-events-none z-0 opacity-90 flex items-end justify-center overflow-hidden">
+        <svg viewBox="0 0 360 120" class="w-full h-full drop-shadow-[0_-10px_25px_rgba(255,107,26,0.45)]">
+            <!-- Hearth Arch Shadow -->
+            <path d="M 35 120 L 35 55 Q 180 -10 325 55 L 325 120 Z" fill="#180a05" opacity="0.88"/>
+            <path d="M 45 120 L 45 60 Q 180 4 315 60 L 315 120 Z" fill="#240e07" stroke="#522a18" stroke-width="4"/>
+            <!-- Glowing Ember Bed -->
+            <ellipse cx="180" cy="112" rx="95" ry="14" fill="#ff4500" opacity="0.55"/>
+            <ellipse cx="180" cy="115" rx="75" ry="10" fill="#ffae00" opacity="0.7"/>
+            <!-- Animated Flames -->
+            <g class="flame-left">
+                <path d="M 142 110 Q 125 75 148 52 Q 162 78 158 110 Z" fill="#ff5e13" opacity="0.88"/>
+                <path d="M 145 110 Q 136 86 149 68 Q 157 88 154 110 Z" fill="#ffbe3b" opacity="0.9"/>
+            </g>
+            <g class="flame-right">
+                <path d="M 218 110 Q 235 72 210 48 Q 198 78 202 110 Z" fill="#ff5500" opacity="0.85"/>
+                <path d="M 214 110 Q 222 85 210 66 Q 202 88 206 110 Z" fill="#ffc94d" opacity="0.9"/>
+            </g>
+            <g class="flame-main">
+                <path d="M 155 112 Q 145 62 180 28 Q 215 62 205 112 Z" fill="#ff6a14" opacity="0.92"/>
+                <path d="M 164 112 Q 160 76 180 46 Q 200 76 196 112 Z" fill="#ffba33" opacity="0.95"/>
+                <path d="M 172 112 Q 171 90 180 72 Q 189 90 188 112 Z" fill="#fff3b0" opacity="0.95"/>
+            </g>
+            <!-- Firewood Logs -->
+            <rect x="115" y="98" width="130" height="16" rx="7" fill="#3b1d10" transform="rotate(-6 180 106)" stroke="#241008" stroke-width="2"/>
+            <rect x="120" y="100" width="120" height="15" rx="7" fill="#4f2716" transform="rotate(7 180 108)" stroke="#241008" stroke-width="2"/>
+        </svg>
+    </div>
+
+    <!-- Top Christmas Garland & Twinkling Fairy Lights -->
+    <div class="fixed top-0 inset-x-0 pointer-events-none z-20 overflow-hidden h-16">
+        <svg viewBox="0 0 1200 70" preserveAspectRatio="none" class="w-full h-14">
+            <!-- Pine Wire Garland -->
+            <path d="M 0 10 Q 150 42 300 14 Q 450 44 600 16 Q 750 44 900 14 Q 1050 42 1200 10" fill="none" stroke="#1a3a2a" stroke-width="7" stroke-linecap="round"/>
+            <path d="M 0 10 Q 150 42 300 14 Q 450 44 600 16 Q 750 44 900 14 Q 1050 42 1200 10" fill="none" stroke="#2c5e42" stroke-width="3" stroke-dasharray="6 4"/>
+            <!-- Holly Berries -->
+            <g fill="#c92a37">
+                <circle cx="300" cy="18" r="4"/><circle cx="306" cy="21" r="3.5"/><circle cx="295" cy="22" r="3.5"/>
+                <circle cx="600" cy="20" r="4"/><circle cx="606" cy="23" r="3.5"/><circle cx="595" cy="24" r="3.5"/>
+                <circle cx="900" cy="18" r="4"/><circle cx="906" cy="21" r="3.5"/><circle cx="895" cy="22" r="3.5"/>
+            </g>
+            <!-- Fairy Light Bulbs -->
+            <circle cx="75" cy="26" r="5" fill="#ffd166" class="fairy-bulb" style="color:#ffd166; animation-delay:0s"/>
+            <circle cx="150" cy="34" r="5.5" fill="#ff9f43" class="fairy-bulb" style="color:#ff9f43; animation-delay:0.5s"/>
+            <circle cx="225" cy="27" r="5" fill="#fff0b3" class="fairy-bulb" style="color:#fff0b3; animation-delay:1.1s"/>
+            <circle cx="375" cy="29" r="5" fill="#ff6b6b" class="fairy-bulb" style="color:#ff6b6b; animation-delay:0.3s"/>
+            <circle cx="450" cy="36" r="5.5" fill="#ffd166" class="fairy-bulb" style="color:#ffd166; animation-delay:1.4s"/>
+            <circle cx="525" cy="28" r="5" fill="#ff9f43" class="fairy-bulb" style="color:#ff9f43; animation-delay:0.8s"/>
+            <circle cx="675" cy="28" r="5" fill="#fff0b3" class="fairy-bulb" style="color:#fff0b3; animation-delay:0.2s"/>
+            <circle cx="750" cy="36" r="5.5" fill="#ffd166" class="fairy-bulb" style="color:#ffd166; animation-delay:1.2s"/>
+            <circle cx="825" cy="27" r="5" fill="#ff6b6b" class="fairy-bulb" style="color:#ff6b6b; animation-delay:0.6s"/>
+            <circle cx="975" cy="26" r="5" fill="#ff9f43" class="fairy-bulb" style="color:#ff9f43; animation-delay:1.5s"/>
+            <circle cx="1050" cy="34" r="5.5" fill="#ffd166" class="fairy-bulb" style="color:#ffd166; animation-delay:0.4s"/>
+            <circle cx="1125" cy="25" r="5" fill="#fff0b3" class="fairy-bulb" style="color:#fff0b3; animation-delay:0.9s"/>
+        </svg>
+    </div>
+
+    <!-- Top Navigation & Controls -->
+    <header class="relative z-30 max-w-6xl mx-auto px-4 pt-12 pb-3 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+            <span class="text-2xl sm:text-3xl drop-shadow-[0_0_8px_rgba(255,193,77,0.6)]">🎄</span>
+            <div>
+                <h1 class="font-serif text-lg sm:text-xl font-bold text-amber-200 tracking-wide leading-tight">
+                    12 คืนศักดิ์สิทธิ์แห่งคริสต์มาส
+                </h1>
+                <p class="text-xs text-amber-100/60 font-body">คำอธิษฐาน 13 ข้อ • ทำลาย 12 คืน • เปิดใบสุดท้าย (6 ม.ค.)</p>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-2 flex-wrap">
+            <!-- Play Mode Switcher -->
+            <div class="flex items-center p-1 rounded-full bg-slate-900/75 border border-amber-500/25 text-xs backdrop-blur-md">
+                <button id="btn-mode-continuous" type="button" onclick="setPlayMode('continuous')" class="px-3 py-1.5 rounded-full font-display transition-all bg-amber-600 text-amber-50 shadow">
+                    เล่นต่อเนื่อง
+                </button>
+                <button id="btn-mode-real" type="button" onclick="setPlayMode('real')" class="px-3 py-1.5 rounded-full font-display transition-all text-amber-100/65 hover:text-amber-100">
+                    ตามคืนจริง
+                </button>
+            </div>
+
+            <!-- Sound Toggle -->
+            <button id="btn-sound" onclick="toggleSound()" title="เปิด/ปิดเสียงเอฟเฟกต์" class="p-2.5 rounded-full bg-slate-900/75 border border-amber-500/25 text-amber-200 hover:bg-amber-500/20 transition-all backdrop-blur-md">
+                <span id="sound-icon">🔊</span>
+            </button>
+
+            <!-- Reset Button (Visible when ritual started) -->
+            <button id="btn-header-reset" onclick="openConfirmReset()" class="hidden px-3 py-2 rounded-full bg-red-950/60 border border-red-400/30 text-red-200 hover:bg-red-900/70 text-xs font-display transition-all backdrop-blur-md">
+                เริ่มใหม่
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="relative z-10 max-w-5xl mx-auto px-4 pb-44 sm:pb-36 pt-2">
+
+        <!-- =========================================================
+             STEP 1: WRITE 13 WISHES
+        ========================================================== -->
+        <section id="view-write" class="hidden">
+            <!-- Welcome Banner -->
+            <div class="bg-slate-900/65 backdrop-blur-md border border-amber-400/25 rounded-3xl p-6 sm:p-8 mb-6 shadow-2xl text-center">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-200 text-xs font-display mb-3">
+                    <span>✨</span> พิธีกรรมแห่งความหวังในฤดูหนาว <span>✨</span>
+                </div>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-amber-100 mb-3">
+                    เขียนคำอธิษฐานทั้ง 13 ข้อของคุณ
+                </h2>
+                <p class="text-sm sm:text-base text-amber-50/80 max-w-2xl mx-auto leading-relaxed">
+                    ตั้งแต่วันที่ 25 ธันวาคม ไปจนถึง 5 มกราคม (รวม 12 คืน) เราจะพับกระดาษคำอธิษฐานทั้ง 13 ใบใส่ลงในถาด 
+                    แล้วสุ่มหยิบขึ้นมาทำลายคืนละ 1 ใบ <strong class="text-amber-200">โดยห้ามแอบดูเนื้อหาข้างใน</strong> 
+                    เพื่อฝากให้จักรวาลช่วยดูแล จนเหลือเพียง <strong class="text-amber-300">ใบสุดท้าย (ใบที่ 13)</strong> ในเช้าวันที่ 6 มกราคม... นั่นคือพรที่คุณจะต้องลงมือทำให้สำเร็จด้วยตัวเอง
+                </p>
+
+                <!-- Helper Toolbar -->
+                <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
+                    <div class="px-4 py-1.5 rounded-full bg-amber-950/70 border border-amber-500/30 text-sm font-display text-amber-200">
+                        กรอกแล้ว <span id="wish-count" class="font-bold text-amber-300">0</span> / 13 ข้อ
+                    </div>
+                    <button onclick="fillSampleWishes()" class="px-4 py-1.5 rounded-full bg-emerald-900/60 hover:bg-emerald-800/70 border border-emerald-400/35 text-emerald-100 text-sm font-display transition-all active:scale-95">
+                        ✨ เติมตัวอย่างพร 13 ข้อ
+                    </button>
+                    <button onclick="clearAllWishes()" class="px-4 py-1.5 rounded-full bg-slate-800/70 hover:bg-slate-700/80 border border-slate-500/35 text-slate-200 text-sm font-display transition-all active:scale-95">
+                        ล้างทั้งหมด
+                    </button>
+                </div>
+            </div>
+
+            <!-- 13 Parchment Inputs Grid -->
+            <div id="wishes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+                <!-- Generated by JS -->
+            </div>
+
+            <!-- Submit Button -->
+            <div class="flex justify-center">
+                <button id="btn-fold-all" onclick="startFoldingRitual()" class="group relative px-8 py-4 rounded-2xl font-display font-medium text-base sm:text-lg transition-all duration-300 bg-gradient-to-r from-amber-600 via-orange-600 to-red-700 hover:from-amber-500 hover:to-red-600 text-amber-50 shadow-[0_8px_30px_rgba(234,88,12,0.45)] hover:shadow-[0_12px_36px_rgba(255,140,40,0.65)] active:scale-95">
+                    <span class="flex items-center gap-2.5">
+                        <span>✉️</span>
+                        <span>พับห่อ & ปิดผนึกทั้ง 13 แผ่น</span>
+                    </span>
+                </button>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             STEP 2: FOLDING & SHUFFLING ANIMATION
+        ========================================================== -->
+        <section id="view-fold" class="hidden min-h-[65vh] flex flex-col items-center justify-center text-center py-8">
+            <div class="bg-slate-900/60 backdrop-blur-md border border-amber-400/25 rounded-3xl p-8 w-full max-w-xl shadow-2xl">
+                <h2 id="fold-status-title" class="font-serif text-2xl sm:text-3xl font-bold text-amber-200 mb-2">
+                    กำลังพับและปิดผนึกคำอธิษฐาน...
+                </h2>
+                <p id="fold-status-sub" class="text-sm text-amber-100/75 mb-8">
+                    เก็บความปรารถนาทั้ง 13 ข้อไว้ในกระดาษพาร์ชเมนต์อย่างทะนุถนอม
+                </p>
+
+                <!-- Animation Stage -->
+                <div id="fold-stage" class="relative h-64 w-full flex items-center justify-center overflow-visible">
+                    <!-- Dynamic animated papers inserted via JS -->
+                </div>
+
+                <div class="mt-6">
+                    <button onclick="skipFoldingAnimation()" class="px-4 py-1.5 rounded-full bg-slate-800/80 hover:bg-slate-700/80 border border-amber-400/30 text-amber-200/80 hover:text-amber-100 text-xs font-display transition-all">
+                        ข้ามอนิเมชั่น →
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             STEP 3: NIGHTS 1 - 12 RITUAL & TRAY
+        ========================================================== -->
+        <section id="view-ritual" class="hidden">
+            <!-- 12 Nights Candle Progress Tracker -->
+            <div class="bg-slate-900/65 backdrop-blur-md border border-amber-400/20 rounded-3xl p-4 sm:p-5 mb-6 shadow-xl">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <div>
+                        <span id="current-night-badge" class="inline-block px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-200 text-xs font-display font-medium">
+                            คืนที่ 1 / 12 (25 ธ.ค.)
+                        </span>
+                        <span id="remaining-count-text" class="ml-2 text-xs sm:text-sm text-amber-100/75">
+                            เหลือกระดาษในถาด 13 / 13 ใบ
+                        </span>
+                    </div>
+                    <div id="mode-indicator-text" class="text-xs text-amber-200/60 font-display">
+                        โหมดเล่นต่อเนื่อง
+                    </div>
+                </div>
+                
+                <!-- 12 Candles Grid -->
+                <div id="nights-tracker" class="grid grid-cols-6 sm:grid-cols-12 gap-1.5 sm:gap-2">
+                    <!-- Generated by JS -->
+                </div>
+            </div>
+
+            <!-- Real-Night Lock Notice (Only shown when locked in Real Mode) -->
+            <div id="real-mode-lock-banner" class="hidden bg-indigo-950/75 backdrop-blur-md border border-indigo-400/35 rounded-3xl p-6 mb-6 text-center shadow-xl">
+                <div class="text-3xl mb-2">🌙</div>
+                <h3 class="font-serif text-xl font-bold text-amber-200 mb-2">
+                    พิธีกรรมของคืนนี้เสร็จสิ้นแล้ว
+                </h3>
+                <p id="real-lock-countdown" class="text-sm text-amber-100/80 mb-4">
+                    กลับมาใหม่อีกครั้งในคืนถัดไปเพื่อหยิบใบถัดไปนะ
+                </p>
+                <button onclick="setPlayMode('continuous')" class="px-5 py-2 rounded-full bg-amber-600/80 hover:bg-amber-500 text-amber-50 text-xs sm:text-sm font-display transition-all">
+                    สลับเป็นโหมดเล่นต่อเนื่อง (ทดสอบต่อทันที)
+                </button>
+            </div>
+
+            <!-- Instruction Header -->
+            <div class="text-center mb-5">
+                <h2 id="ritual-heading" class="font-serif text-2xl sm:text-3xl font-bold text-amber-100 mb-1.5">
+                    เลือกหยิบกระดาษ 1 แผ่นจากถาด
+                </h2>
+                <p id="ritual-subheading" class="text-sm text-amber-100/75 mb-4">
+                    หลับตาอธิษฐานเบาๆ แล้วแตะเลือกกระดาษ 1 ใบเพื่อนำไปทำลายโดยไม่เปิดดู
+                </p>
+                <button id="btn-pick-random" onclick="pickRandomPaper()" class="px-5 py-2 rounded-full bg-amber-600/30 hover:bg-amber-600/50 border border-amber-400/45 text-amber-100 text-xs sm:text-sm font-display transition-all active:scale-95">
+                    🎲 สุ่มหยิบ 1 แผ่นสำหรับคืนนี้
+                </button>
+            </div>
+
+            <!-- Interactive Wooden Paper Tray -->
+            <div class="relative max-w-3xl mx-auto mb-6">
+                <div id="paper-tray" class="wooden-tray rounded-[2.2rem] p-6 sm:p-10 min-h-[300px] sm:min-h-[340px] flex flex-wrap items-center justify-center gap-4 sm:gap-5 relative overflow-hidden">
+                    <!-- Subtle Christmas Pine Corner Decorations -->
+                    <div class="absolute top-2 left-3 text-xl opacity-45 pointer-events-none">🌿</div>
+                    <div class="absolute bottom-2 right-3 text-xl opacity-45 pointer-events-none">🍒</div>
+                    <!-- Paper items rendered by JS -->
+                </div>
+            </div>
+
+            <!-- History Panel: Past Nights Record -->
+            <div class="max-w-3xl mx-auto bg-slate-900/55 backdrop-blur-md border border-amber-400/15 rounded-3xl p-4 sm:p-5">
+                <h3 class="font-serif text-sm sm:text-base font-bold text-amber-200 mb-3 flex items-center gap-2">
+                    <span>📜</span>
+                    <span>บันทึกคืนที่ผ่านมา (ไม่เปิดเผยเนื้อหาที่ถูกทำลาย)</span>
+                </h3>
+                <div id="history-log" class="grid grid-cols-3 sm:grid-cols-6 gap-2 text-center">
+                    <!-- Rendered by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             STEP 4: JAN 6 - FINAL WISH (13th PAPER) REVEAL
+        ========================================================== -->
+        <section id="view-reveal" class="hidden py-4">
+            <div class="max-w-2xl mx-auto text-center">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/20 border border-amber-300/40 text-amber-200 text-xs sm:text-sm font-display mb-4 shadow-[0_0_20px_rgba(255,193,77,0.3)]">
+                    <span>🌟</span> เช้าวันประจักษ์ (6 มกราคม) — เปิดคำอธิษฐานใบที่ 13 <span>🌟</span>
+                </div>
+
+                <!-- Special Gold-Bordered Parchment Card -->
+                <div id="final-wish-card" class="anim-unfold parchment-card rounded-3xl p-8 sm:p-12 relative overflow-hidden border-2 border-amber-500/70 shadow-[0_0_50px_rgba(255,180,60,0.35)] mb-7">
+                    <!-- Corner Ornaments -->
+                    <div class="absolute top-3 left-4 text-amber-700/40 text-2xl">✦</div>
+                    <div class="absolute top-3 right-4 text-amber-700/40 text-2xl">✦</div>
+                    <div class="absolute bottom-3 left-4 text-amber-700/40 text-2xl">✦</div>
+                    <div class="absolute bottom-3 right-4 text-amber-700/40 text-2xl">✦</div>
+
+                    <p class="font-display text-xs uppercase tracking-[0.2em] text-amber-800/70 mb-3">
+                        คำอธิษฐานข้อสุดท้ายที่เหลืออยู่ (ใบที่ 13)
+                    </p>
+                    <div class="w-16 h-0.5 bg-amber-700/30 mx-auto mb-6"></div>
+
+                    <blockquote id="final-wish-text" class="font-serif text-2xl sm:text-3xl font-bold text-amber-950 leading-relaxed mb-6 px-2">
+                        <!-- Final wish text -->
+                    </blockquote>
+
+                    <div class="w-16 h-0.5 bg-amber-700/30 mx-auto mb-5"></div>
+                    <p class="text-sm sm:text-base text-amber-900/85 font-body leading-relaxed max-w-lg mx-auto">
+                        “นี่คือคำอธิษฐานข้อเดียวที่เหลืออยู่ ซึ่งเป็นสิ่งที่คุณต้องลงมือทำให้สำเร็จด้วยตัวคุณเอง ส่วนอีก 12 ข้อที่ได้ส่งมอบให้ค่ำคืนศักดิ์สิทธิ์ไปแล้ว ขอให้จักรวาลและปาฏิหาริย์ดูแล”
+                    </p>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-wrap items-center justify-center gap-3">
+                    <button onclick="downloadWishCard()" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 text-amber-950 font-display font-semibold shadow-lg hover:shadow-amber-500/40 transition-all active:scale-95 flex items-center gap-2">
+                        <span>🖼️</span>
+                        <span>บันทึกรูปการ์ดคำอธิษฐาน (PNG)</span>
+                    </button>
+                    <button onclick="openConfirmReset()" class="px-6 py-3.5 rounded-2xl bg-slate-800/80 hover:bg-slate-700/80 border border-amber-400/30 text-amber-100 font-display font-medium transition-all active:scale-95 flex items-center gap-2">
+                        <span>🔄</span>
+                        <span>เริ่มพิธีใหม่ (ปีถัดไป)</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Creator Credit -->
+        <footer class="mt-10 flex flex-wrap items-center justify-center gap-3 relative z-20">
+            <a href="https://www.instagram.com/c0mmonbird_/" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/65 hover:bg-slate-900/90 border border-amber-400/25 hover:border-amber-300/55 text-amber-100/80 hover:text-amber-100 text-xs sm:text-sm font-display backdrop-blur-md shadow-lg transition-all duration-300 hover:-translate-y-0.5">
+                <svg class="w-4 h-4 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                <span>เครดิตผู้สร้าง • <strong class="text-amber-200 font-medium">Ig : c0mmonbird_</strong></span>
+            </a>
+
+            <div class="gemini-neon-badge inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs sm:text-sm font-display backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 select-none">
+                <svg class="gemini-neon-icon w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="geminiStarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#38bdf8"/>
+                            <stop offset="55%" stop-color="#818cf8"/>
+                            <stop offset="100%" stop-color="#e879f9"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" fill="url(#geminiStarGrad)"/>
+                </svg>
+                <span class="gemini-neon-text tracking-wide font-medium">Power by gemini Neon</span>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Background Music: วางไฟล์ music.mp3 ไว้โฟลเดอร์เดียวกับ index.html (หรือเปลี่ยนชื่อไฟล์ตรง src ได้เลย) -->
+    <audio id="bgm-audio" src="music.mp3" autoplay loop preload="auto" class="hidden"></audio>
+
+    <!-- =========================================================
+         DESTRUCTION MODAL OVERLAY
+    ========================================================== -->
+    <div id="destroy-overlay" class="hidden fixed inset-0 z-40 bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="relative w-full max-w-lg bg-gradient-to-b from-slate-900/95 to-stone-950/95 border border-amber-400/30 rounded-3xl p-6 sm:p-8 text-center shadow-2xl overflow-hidden">
+            
+            <!-- State A: Choose Destruction Method -->
+            <div id="destroy-choice-panel">
+                <span class="inline-block px-3 py-1 rounded-full bg-red-900/50 border border-red-400/30 text-red-200 text-xs font-display mb-4">
+                    🔒 คำอธิษฐานถูกปิดผนึกไว้ ห้ามแอบดูนะ
+                </span>
+
+                <!-- Floating Sealed Paper Visual -->
+                <div class="h-44 flex items-center justify-center my-2 relative">
+                    <div id="selected-paper-visual" class="folded-paper w-36 h-24 rounded-xl flex items-center justify-center shadow-2xl transform -rotate-2">
+                        <div class="wax-seal w-9 h-9 rounded-full flex items-center justify-center text-amber-100 text-xs font-serif">
+                            ❄
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-amber-100 mb-1">
+                    เลือกวิธีทำลายกระดาษคืนนี้
+                </h3>
+                <p class="text-xs sm:text-sm text-amber-100/65 mb-6">
+                    ปล่อยวางพรข้อนี้ไปกับค่ำคืนอันศักดิ์สิทธิ์
+                </p>
+
+                <!-- 3 Destruction Buttons -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-5">
+                    <button onclick="executeDestruction('burn')" class="group p-3.5 rounded-2xl bg-gradient-to-b from-orange-700/80 to-red-900/80 hover:from-orange-600 hover:to-red-800 border border-orange-400/40 text-amber-50 font-display transition-all active:scale-95 flex flex-col items-center gap-1.5 shadow-lg">
+                        <span class="text-2xl group-hover:scale-110 transition-transform">🔥</span>
+                        <span class="text-sm font-medium">เผาไฟในเตาผิง</span>
+                    </button>
+                    <button onclick="executeDestruction('tear')" class="group p-3.5 rounded-2xl bg-gradient-to-b from-amber-800/80 to-stone-800/80 hover:from-amber-700 hover:to-stone-700 border border-amber-400/35 text-amber-50 font-display transition-all active:scale-95 flex flex-col items-center gap-1.5 shadow-lg">
+                        <span class="text-2xl group-hover:scale-110 transition-transform">✂️</span>
+                        <span class="text-sm font-medium">ฉีกทำลาย</span>
+                    </button>
+                    <button onclick="executeDestruction('trash')" class="group p-3.5 rounded-2xl bg-gradient-to-b from-emerald-900/80 to-slate-800/80 hover:from-emerald-800 hover:to-slate-700 border border-emerald-400/35 text-amber-50 font-display transition-all active:scale-95 flex flex-col items-center gap-1.5 shadow-lg">
+                        <span class="text-2xl group-hover:scale-110 transition-transform">🗑️</span>
+                        <span class="text-sm font-medium">ขยำทิ้งลงถัง</span>
+                    </button>
+                </div>
+
+                <button onclick="cancelSelection()" class="text-xs text-amber-200/60 hover:text-amber-200 underline underline-offset-4 font-display">
+                    หยิบใหม่ / เปลี่ยนใจ
+                </button>
+            </div>
+
+            <!-- State B: Destruction Animation Stage -->
+            <div id="destroy-anim-panel" class="hidden py-6">
+                <p id="destroy-anim-label" class="font-serif text-lg text-amber-200 mb-4">กำลังเผาไฟ...</p>
+                <div id="destroy-stage" class="relative h-60 w-full flex items-center justify-center overflow-visible">
+                    <!-- Dynamic animation elements injected by JS -->
+                </div>
+            </div>
+
+            <!-- State C: Post-Destruction Warm Message -->
+            <div id="destroy-done-panel" class="hidden py-6">
+                <div class="text-4xl mb-3">✨</div>
+                <h3 id="destroy-done-title" class="font-serif text-2xl font-bold text-amber-200 mb-2">
+                    คืนที่ 1 เสร็จสิ้น...
+                </h3>
+                <p class="text-sm sm:text-base text-amber-100/80 mb-7 leading-relaxed">
+                    ปล่อยพรข้อนี้ให้จักรวาลและสายลมฤดูหนาวช่วยดูแล
+                </p>
+                <button onclick="finishNightAndContinue()" class="px-7 py-3 rounded-2xl bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-500 hover:to-orange-500 text-amber-50 font-display font-medium shadow-lg transition-all active:scale-95">
+                    ไปสู่คืนถัดไป →
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- =========================================================
+         CUSTOM CONFIRM RESET MODAL (No browser confirm())
+    ========================================================== -->
+    <div id="confirm-modal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-slate-900 border border-amber-400/30 rounded-3xl p-6 max-w-sm w-full text-center shadow-2xl">
+            <div class="text-3xl mb-2">🎄</div>
+            <h3 class="font-serif text-xl font-bold text-amber-100 mb-2">เริ่มพิธีกรรม 12 คืนใหม่?</h3>
+            <p class="text-sm text-amber-100/70 mb-6">
+                คำอธิษฐานและความคืบหน้าทั้งหมดในรอบนี้จะถูกล้างออก เพื่อให้คุณเขียนพรใหม่ทั้ง 13 ข้อ
+            </p>
+            <div class="flex gap-3 justify-center">
+                <button onclick="closeConfirmReset()" class="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-display transition-all">
+                    ยกเลิก
+                </button>
+                <button onclick="confirmResetRitual()" class="px-5 py-2.5 rounded-xl bg-red-700 hover:bg-red-600 text-white text-sm font-display font-medium transition-all">
+                    ยืนยันเริ่มใหม่
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-slate-900/95 border border-amber-400/40 text-amber-100 text-sm font-display shadow-xl opacity-0 pointer-events-none transition-all duration-300">
+        ข้อความแจ้งเตือน
+    </div>
+
+    <!-- Hidden Canvas for Generating Downloadable Wish Card -->
+    <canvas id="exportCardCanvas" width="1080" height="1350" class="hidden"></canvas>
+
+    <script>
+        /* =========================================================
+           1. DATA & STATE MANAGEMENT
+        ========================================================= */
+        const STORAGE_KEY = 'holy_nights_13_wishes_v1';
+
+        const TOTAL_WISHES = 13;
+        const TOTAL_NIGHTS = 12;
+
+        const NIGHT_DATES = [
+            '25 ธ.ค.', '26 ธ.ค.', '27 ธ.ค.', '28 ธ.ค.',
+            '29 ธ.ค.', '30 ธ.ค.', '31 ธ.ค.', '1 ม.ค.',
+            '2 ม.ค.', '3 ม.ค.', '4 ม.ค.', '5 ม.ค.'
+        ];
+
+        const SAMPLE_WISHES = [
+            'ขอให้สุขภาพร่างกายและจิตใจแข็งแรง มีพลังบวกในทุกๆ วัน',
+            'ขอให้ได้ออกเดินทางไปยังสถานที่ที่ใฝ่ฝันและเก็บความทรงจำแสนพิเศษ',
+            'ขอให้มีสมาธิและวินัยในการพัฒนาทักษะใหม่ๆ ที่ตั้งใจไว้ให้สำเร็จ',
+            'ขอให้การเงินมั่นคง มีเงินเก็บตามเป้าหมาย และใช้จ่ายอย่างสบายใจ',
+            'ขอให้ครอบครัวและคนที่รักทุกคนอยู่เย็นเป็นสุข ปลอดภัย และยิ้มได้เสมอ',
+            'ขอให้ได้พบเจอเพื่อนใหม่และกัลยาณมิตรที่คอยสนับสนุนซึ่งกันและกัน',
+            'ขอให้ปล่อยวางเรื่องที่ควบคุมไม่ได้ และใจดีกับตัวเองให้มากขึ้น',
+            'ขอให้งานที่ทำมีความหมาย ก้าวหน้า และได้รับโอกาสดีๆ ที่ไม่คาดฝัน',
+            'ขอให้มีเวลาพักผ่อน อ่านหนังสือดีๆ และดูแลความสุขเล็กๆ รอบตัว',
+            'ขอให้กล้าก้าวออกจากกรอบเดิมๆ เพื่อเริ่มต้นโปรเจกต์ที่อยากทำมานาน',
+            'ขอให้บ้านเต็มไปด้วยความอบอุ่น เสียงหัวเราะ และความสงบใจ',
+            'ขอให้ทุกความพยายามในปีที่ผ่านมาผลิดอกออกผลอย่างงดงามในปีนี้',
+            'ขอให้ได้เรียนรู้และเติบโตเป็นตัวเองในเวอร์ชันที่ดีขึ้นและมีความสุขกว่าเดิม'
+        ];
+
+        let state = {
+            stage: 'write', // 'write' | 'fold' | 'ritual' | 'reveal'
+            wishes: Array(TOTAL_WISHES).fill(''),
+            papers: [], // { id, text, angle }
+            history: [], // { night, date, method: 'burn' | 'tear' | 'trash' }
+            currentNight: 1, // 1 to 12 (when 13th paper remains -> reveal stage)
+            playMode: 'continuous', // 'continuous' | 'real'
+            lastDestroyedDate: null, // 'YYYY-MM-DD' local date for real-night lock
+            soundEnabled: true,
+            finalWishText: ''
+        };
+
+        // Transient UI state (not persisted)
+        let selectedPaperId = null;
+        let isDestroying = false;
+        let foldTimers = [];
+        let countdownInterval = null;
+        let toastTimer = null;
+
+        /**
+         * Safely persist app state to localStorage.
+         */
+        function saveState() {
+            try {
+                const payload = Object.assign({}, state);
+                if (payload.stage === 'fold') {
+                    payload.stage = 'ritual';
+                }
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+            } catch (err) {
+                console.warn('ไม่สามารถบันทึกข้อมูลลง localStorage ได้:', err);
+            }
+        }
+
+        /**
+         * Safely restore app state from localStorage with validation.
+         */
+        function loadState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) return;
+                const parsed = JSON.parse(raw);
+                if (!parsed || typeof parsed !== 'object') return;
+
+                state.stage = ['write', 'ritual', 'reveal'].includes(parsed.stage) ? parsed.stage : 'write';
+                state.wishes = Array.isArray(parsed.wishes) && parsed.wishes.length === TOTAL_WISHES
+                    ? parsed.wishes.map((w) => (typeof w === 'string' ? w : ''))
+                    : Array(TOTAL_WISHES).fill('');
+                state.papers = Array.isArray(parsed.papers) ? parsed.papers : [];
+                state.history = Array.isArray(parsed.history) ? parsed.history : [];
+                state.currentNight = typeof parsed.currentNight === 'number' && parsed.currentNight >= 1
+                    ? Math.min(parsed.currentNight, TOTAL_WISHES)
+                    : 1;
+                state.playMode = parsed.playMode === 'real' ? 'real' : 'continuous';
+                state.lastDestroyedDate = typeof parsed.lastDestroyedDate === 'string' ? parsed.lastDestroyedDate : null;
+                state.soundEnabled = typeof parsed.soundEnabled === 'boolean' ? parsed.soundEnabled : true;
+                state.finalWishText = typeof parsed.finalWishText === 'string' ? parsed.finalWishText : '';
+
+                // Ensure consistency if only the 13th paper remains
+                if (state.stage === 'ritual' && state.papers.length === 1) {
+                    state.finalWishText = state.papers[0].text || state.finalWishText;
+                    state.stage = 'reveal';
+                    state.currentNight = TOTAL_WISHES;
+                } else if (state.stage === 'ritual' && state.papers.length === 0) {
+                    state.stage = 'write';
+                }
+            } catch (err) {
+                console.warn('ข้อมูลที่บันทึกไว้ไม่ถูกต้อง กำลังเริ่มใหม่:', err);
+            }
+        }
+
+        /**
+         * Get local date string as YYYY-MM-DD (respects user timezone, e.g., Bangkok).
+         */
+        function getTodayLocalDate() {
+            const now = new Date();
+            const y = now.getFullYear();
+            const m = String(now.getMonth() + 1).padStart(2, '0');
+            const d = String(now.getDate()).padStart(2, '0');
+            return `${y}-${m}-${d}`;
+        }
+
+        /**
+         * Fisher-Yates shuffle to randomize folded papers in the tray.
+         */
+        function shuffleArray(arr) {
+            const copy = arr.slice();
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                const tmp = copy[i];
+                copy[i] = copy[j];
+                copy[j] = tmp;
+            }
+            return copy;
+        }
+
+        /**
+         * Update header controls (play mode pill, sound icon, reset button visibility).
+         */
+        function updateHeaderUI() {
+            const btnCont = document.getElementById('btn-mode-continuous');
+            const btnReal = document.getElementById('btn-mode-real');
+            const soundIcon = document.getElementById('sound-icon');
+            const btnReset = document.getElementById('btn-header-reset');
+            const modeText = document.getElementById('mode-indicator-text');
+
+            if (btnCont && btnReal) {
+                const activeCls = 'px-3 py-1.5 rounded-full font-display transition-all bg-amber-600 text-amber-50 shadow';
+                const inactiveCls = 'px-3 py-1.5 rounded-full font-display transition-all text-amber-100/65 hover:text-amber-100';
+                btnCont.className = state.playMode === 'continuous' ? activeCls : inactiveCls;
+                btnReal.className = state.playMode === 'real' ? activeCls : inactiveCls;
+            }
+
+            if (soundIcon) {
+                soundIcon.textContent = state.soundEnabled ? '🔊' : '🔇';
+            }
+
+            if (btnReset) {
+                if (state.stage === 'write') {
+                    btnReset.classList.add('hidden');
+                } else {
+                    btnReset.classList.remove('hidden');
+                }
+            }
+
+            if (modeText) {
+                modeText.textContent = state.playMode === 'real'
+                    ? 'โหมดตามคืนจริง (วันละ 1 คืน)'
+                    : 'โหมดเล่นต่อเนื่อง';
+            }
+        }
+
+        /**
+         * Switch between 'continuous' and 'real' (1 paper per calendar day) modes.
+         */
+        function setPlayMode(mode) {
+            if (mode !== 'continuous' && mode !== 'real') return;
+            state.playMode = mode;
+            saveState();
+            updateHeaderUI();
+
+            if (state.stage === 'ritual') {
+                renderRitualView();
+            }
+
+            showToast(
+                mode === 'real'
+                    ? 'เปลี่ยนเป็นโหมดตามคืนจริง (หยิบได้คืนละ 1 แผ่น)'
+                    : 'เปลี่ยนเป็นโหมดเล่นต่อเนื่อง'
+            );
+        }
+
+        /**
+         * Show a non-blocking toast message near the bottom of the screen.
+         */
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            if (!toast) return;
+            toast.textContent = message;
+            toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-2');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-2');
+            }, 2800);
+        }
+
+        /* =========================================================
+           2. WEB AUDIO API SOUND EFFECTS (SFX ONLY)
+        ========================================================= */
+        let audioCtx = null;
+
+        function initAudio() {
+            if (!state.soundEnabled) return null;
+            try {
+                if (!audioCtx) {
+                    const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                    if (!AudioContextClass) return null;
+                    audioCtx = new AudioContextClass();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume().catch(() => {});
+                }
+                return audioCtx;
+            } catch (err) {
+                return null;
+            }
+        }
+
+        /**
+         * Create a filtered white-noise buffer for paper/fire Foley effects.
+         */
+        function createNoiseBuffer(ctx, durationSec) {
+            const sampleRate = ctx.sampleRate;
+            const frameCount = Math.floor(sampleRate * durationSec);
+            const buffer = ctx.createBuffer(1, frameCount, sampleRate);
+            const data = buffer.getChannelData(0);
+            for (let i = 0; i < frameCount; i++) {
+                data[i] = Math.random() * 2 - 1;
+            }
+            return buffer;
+        }
+
+        /**
+         * Synthesize ritual sound effects without external sound files.
+         * @param {'fold'|'seal'|'burn'|'tear'|'trash'|'reveal'} type
+         */
+        function playSound(type) {
+            if (!state.soundEnabled) return;
+            const ctx = initAudio();
+            if (!ctx) return;
+
+            const now = ctx.currentTime;
+
+            try {
+                if (type === 'fold') {
+                    const src = ctx.createBufferSource();
+                    src.buffer = createNoiseBuffer(ctx, 0.22);
+                    const filter = ctx.createBiquadFilter();
+                    filter.type = 'bandpass';
+                    filter.frequency.setValueAtTime(1400, now);
+                    filter.frequency.exponentialRampToValueAtTime(2600, now + 0.18);
+                    filter.Q.value = 1.4;
+                    const gain = ctx.createGain();
+                    gain.gain.setValueAtTime(0.001, now);
+                    gain.gain.linearRampToValueAtTime(0.14, now + 0.04);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+                    src.connect(filter).connect(gain).connect(ctx.destination);
+                    src.start(now);
+                    src.stop(now + 0.24);
+                } else if (type === 'seal') {
+                    const osc = ctx.createOscillator();
+                    const gain = ctx.createGain();
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(360, now);
+                    osc.frequency.exponentialRampToValueAtTime(110, now + 0.18);
+                    gain.gain.setValueAtTime(0.22, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
+                    osc.connect(gain).connect(ctx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.22);
+                } else if (type === 'burn') {
+                    // Warm roaring fireplace flame + crackles
+                    const src = ctx.createBufferSource();
+                    src.buffer = createNoiseBuffer(ctx, 1.9);
+                    const filter = ctx.createBiquadFilter();
+                    filter.type = 'lowpass';
+                    filter.frequency.setValueAtTime(700, now);
+                    filter.frequency.exponentialRampToValueAtTime(1600, now + 0.45);
+                    filter.frequency.exponentialRampToValueAtTime(260, now + 1.85);
+                    const gain = ctx.createGain();
+                    gain.gain.setValueAtTime(0.001, now);
+                    gain.gain.linearRampToValueAtTime(0.22, now + 0.22);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 1.9);
+                    src.connect(filter).connect(gain).connect(ctx.destination);
+                    src.start(now);
+                    src.stop(now + 1.92);
+
+                    // Subtle ember crackle pops
+                    for (let i = 0; i < 6; i++) {
+                        const t = now + 0.2 + i * 0.23 + Math.random() * 0.1;
+                        const pop = ctx.createOscillator();
+                        const pg = ctx.createGain();
+                        pop.type = 'square';
+                        pop.frequency.setValueAtTime(900 + Math.random() * 1400, t);
+                        pg.gain.setValueAtTime(0.04, t);
+                        pg.gain.exponentialRampToValueAtTime(0.001, t + 0.03);
+                        pop.connect(pg).connect(ctx.destination);
+                        pop.start(t);
+                        pop.stop(t + 0.035);
+                    }
+                } else if (type === 'tear') {
+                    // Crisp two-stage paper rip
+                    [0, 0.28].forEach((offset, idx) => {
+                        const t = now + offset;
+                        const dur = idx === 0 ? 0.34 : 0.42;
+                        const src = ctx.createBufferSource();
+                        src.buffer = createNoiseBuffer(ctx, dur);
+                        const filter = ctx.createBiquadFilter();
+                        filter.type = 'bandpass';
+                        filter.frequency.setValueAtTime(2200, t);
+                        filter.frequency.exponentialRampToValueAtTime(950, t + dur);
+                        filter.Q.value = 2.0;
+                        const gain = ctx.createGain();
+                        gain.gain.setValueAtTime(0.001, t);
+                        gain.gain.linearRampToValueAtTime(0.22, t + 0.05);
+                        gain.gain.exponentialRampToValueAtTime(0.001, t + dur);
+                        src.connect(filter).connect(gain).connect(ctx.destination);
+                        src.start(t);
+                        src.stop(t + dur + 0.02);
+                    });
+                } else if (type === 'trash') {
+                    // Crumple rustles followed by soft bin thud
+                    [0, 0.16, 0.32].forEach((offset) => {
+                        const t = now + offset;
+                        const src = ctx.createBufferSource();
+                        src.buffer = createNoiseBuffer(ctx, 0.18);
+                        const filter = ctx.createBiquadFilter();
+                        filter.type = 'highpass';
+                        filter.frequency.value = 1100;
+                        const gain = ctx.createGain();
+                        gain.gain.setValueAtTime(0.001, t);
+                        gain.gain.linearRampToValueAtTime(0.16, t + 0.03);
+                        gain.gain.exponentialRampToValueAtTime(0.001, t + 0.18);
+                        src.connect(filter).connect(gain).connect(ctx.destination);
+                        src.start(t);
+                        src.stop(t + 0.2);
+                    });
+
+                    const thud = ctx.createOscillator();
+                    const tg = ctx.createGain();
+                    thud.type = 'sine';
+                    thud.frequency.setValueAtTime(160, now + 0.95);
+                    thud.frequency.exponentialRampToValueAtTime(52, now + 1.15);
+                    tg.gain.setValueAtTime(0.24, now + 0.95);
+                    tg.gain.exponentialRampToValueAtTime(0.001, now + 1.18);
+                    thud.connect(tg).connect(ctx.destination);
+                    thud.start(now + 0.95);
+                    thud.stop(now + 1.2);
+                } else if (type === 'reveal') {
+                    // Warm magical bell chime arpeggio (C major 9)
+                    const notes = [523.25, 659.25, 783.99, 987.77, 1174.66];
+                    notes.forEach((freq, i) => {
+                        const t = now + i * 0.14;
+                        const osc = ctx.createOscillator();
+                        const gain = ctx.createGain();
+                        osc.type = 'sine';
+                        osc.frequency.setValueAtTime(freq, t);
+                        gain.gain.setValueAtTime(0.001, t);
+                        gain.gain.linearRampToValueAtTime(0.14, t + 0.03);
+                        gain.gain.exponentialRampToValueAtTime(0.001, t + 1.6);
+                        osc.connect(gain).connect(ctx.destination);
+                        osc.start(t);
+                        osc.stop(t + 1.65);
+                    });
+                }
+            } catch (err) {
+                console.warn('เสียงเอฟเฟกต์ขัดข้อง:', err);
+            }
+        }
+
+        function toggleSound() {
+            state.soundEnabled = !state.soundEnabled;
+            saveState();
+            updateHeaderUI();
+            if (state.soundEnabled) {
+                playSound('fold');
+                showToast('เปิดเสียงเอฟเฟกต์แล้ว');
+            } else {
+                showToast('ปิดเสียงเอฟเฟกต์แล้ว');
+            }
+        }
+
+        /* =========================================================
+           2B. AUTO-PLAY MP3 BACKGROUND MUSIC (No User Controls)
+        ========================================================= */
+        const BGM_VOLUME = 0.65; // ระดับความดังเพลงประกอบ (0.0 - 1.0)
+
+        function initBgmPlayer() {
+            const audioEl = document.getElementById('bgm-audio');
+            if (!audioEl) return;
+
+            audioEl.volume = BGM_VOLUME;
+            audioEl.loop = true;
+
+            // เผื่อกรณีเบราว์เซอร์บล็อก autoplay ก่อนคลิกครั้งแรก ให้เริ่มเล่นทันทีที่แตะ/คลิกตรงไหนก็ได้บนหน้าเว็บ
+            const unlockEvents = ['pointerdown', 'click', 'touchstart', 'keydown'];
+
+            const removeUnlockListeners = () => {
+                unlockEvents.forEach((evt) => {
+                    window.removeEventListener(evt, tryPlayBgm, { capture: true });
+                });
+            };
+
+            const tryPlayBgm = () => {
+                const playPromise = audioEl.play();
+                if (playPromise && typeof playPromise.then === 'function') {
+                    playPromise.then(() => {
+                        removeUnlockListeners();
+                    }).catch(() => {
+                        // รอการแตะหรือคลิกหน้าจอครั้งแรกเพื่อให้เบราว์เซอร์อนุญาตให้เล่นเสียง
+                    });
+                }
+            };
+
+            audioEl.addEventListener('play', removeUnlockListeners);
+
+            // หากยังไม่พบไฟล์ music.mp3 ในโฟลเดอร์เดียวกัน ให้เงียบไว้โดยไม่แสดงข้อผิดพลาดรบกวนผู้ใช้
+            audioEl.addEventListener('error', () => {
+                removeUnlockListeners();
+                console.warn('ไม่พบไฟล์เพลงประกอบ: กรุณาวางไฟล์ music.mp3 ไว้โฟลเดอร์เดียวกับ index.html');
+            });
+
+            // พยายามเล่นอัตโนมัติทันทีตั้งแต่โหลดหน้าเว็บ
+            tryPlayBgm();
+
+            // สำรองกรณีเบราว์เซอร์บล็อก autoplay (เริ่มเล่นทันทีเมื่อผู้ใช้แตะหน้าเว็บครั้งแรก)
+            unlockEvents.forEach((evt) => {
+                window.addEventListener(evt, tryPlayBgm, { capture: true, passive: true });
+            });
+        }
+
+        /* =========================================================
+           3. BACKGROUND CANVAS: SNOW, EMBERS & MAGIC BURSTS
+        ========================================================= */
+        let canvas = null;
+        let ctx = null;
+        let snowflakes = [];
+        let embers = [];
+        let bursts = [];
+        let animFrameId = null;
+
+        function resizeCanvas() {
+            if (!canvas) return;
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        function initAtmosphere() {
+            canvas = document.getElementById('atmosphereCanvas');
+            if (!canvas) return;
+            ctx = canvas.getContext('2d');
+            resizeCanvas();
+
+            const flakeCount = Math.min(75, Math.max(35, Math.floor(window.innerWidth / 22)));
+            snowflakes = Array.from({ length: flakeCount }, () => ({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                r: 1.2 + Math.random() * 2.8,
+                vy: 0.4 + Math.random() * 0.9,
+                vx: -0.25 + Math.random() * 0.5,
+                wobble: Math.random() * Math.PI * 2,
+                alpha: 0.35 + Math.random() * 0.55
+            }));
+
+            embers = Array.from({ length: 28 }, () => createEmber(true));
+            bursts = [];
+        }
+
+        function createEmber(randomY) {
+            const w = canvas ? canvas.width : window.innerWidth;
+            const h = canvas ? canvas.height : window.innerHeight;
+            return {
+                x: w * 0.5 + (Math.random() - 0.5) * Math.min(340, w * 0.65),
+                y: randomY ? h - Math.random() * 260 : h - 18 - Math.random() * 35,
+                r: 1.1 + Math.random() * 2.2,
+                vy: 0.55 + Math.random() * 1.1,
+                vx: (Math.random() - 0.5) * 0.65,
+                life: randomY ? Math.random() * 1 : 1,
+                decay: 0.003 + Math.random() * 0.005,
+                hue: 22 + Math.random() * 28
+            };
+        }
+
+        /**
+         * Spawn decorative spark bursts (e.g., on burn or final wish reveal).
+         * @param {'fire'|'gold'} type
+         */
+        function spawnBurst(type, originX, originY, count = 42) {
+            const x = originX !== undefined ? originX : window.innerWidth / 2;
+            const y = originY !== undefined ? originY : window.innerHeight / 2;
+            for (let i = 0; i < count; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const speed = 1.6 + Math.random() * 5.2;
+                bursts.push({
+                    x,
+                    y,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed - (type === 'fire' ? 2.2 : 0.8),
+                    r: 2 + Math.random() * 3.5,
+                    life: 1,
+                    decay: 0.012 + Math.random() * 0.016,
+                    color: type === 'fire'
+                        ? (Math.random() > 0.4 ? '#ff8c2b' : '#ffd166')
+                        : (Math.random() > 0.35 ? '#fde68a' : '#fff7ed')
+                });
+            }
+        }
+
+        function animateAtmosphere() {
+            if (!canvas || !ctx) return;
+            const w = canvas.width;
+            const h = canvas.height;
+            ctx.clearRect(0, 0, w, h);
+
+            // Falling snow
+            for (let i = 0; i < snowflakes.length; i++) {
+                const s = snowflakes[i];
+                s.wobble += 0.015;
+                s.y += s.vy;
+                s.x += s.vx + Math.sin(s.wobble) * 0.25;
+                if (s.y > h + 8) {
+                    s.y = -8;
+                    s.x = Math.random() * w;
+                }
+                if (s.x > w + 8) s.x = -8;
+                if (s.x < -8) s.x = w + 8;
+
+                ctx.beginPath();
+                ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 248, 232, ${s.alpha})`;
+                ctx.fill();
+            }
+
+            // Rising fireplace embers
+            for (let i = 0; i < embers.length; i++) {
+                const e = embers[i];
+                e.y -= e.vy;
+                e.x += e.vx + Math.sin(e.y * 0.03) * 0.2;
+                e.life -= e.decay;
+                if (e.life <= 0 || e.y < h * 0.42) {
+                    embers[i] = createEmber(false);
+                    continue;
+                }
+                ctx.beginPath();
+                ctx.arc(e.x, e.y, e.r, 0, Math.PI * 2);
+                ctx.fillStyle = `hsla(${e.hue}, 100%, 62%, ${Math.max(0, e.life * 0.85)})`;
+                ctx.fill();
+            }
+
+            // Transient magic / fire bursts
+            for (let i = bursts.length - 1; i >= 0; i--) {
+                const b = bursts[i];
+                b.x += b.vx;
+                b.y += b.vy;
+                b.vy += 0.05;
+                b.life -= b.decay;
+                if (b.life <= 0) {
+                    bursts.splice(i, 1);
+                    continue;
+                }
+                ctx.save();
+                ctx.globalAlpha = Math.max(0, b.life);
+                ctx.beginPath();
+                ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
+                ctx.fillStyle = b.color;
+                ctx.fill();
+                ctx.restore();
+            }
+
+            animFrameId = requestAnimationFrame(animateAtmosphere);
+        }
+
+        /* =========================================================
+           4. VIEW ROUTER
+        ========================================================= */
+        function renderApp() {
+            const views = {
+                write: document.getElementById('view-write'),
+                fold: document.getElementById('view-fold'),
+                ritual: document.getElementById('view-ritual'),
+                reveal: document.getElementById('view-reveal')
+            };
+
+            Object.values(views).forEach((el) => {
+                if (el) el.classList.add('hidden');
+            });
+
+            clearInterval(countdownInterval);
+            countdownInterval = null;
+
+            updateHeaderUI();
+
+            if (state.stage === 'write') {
+                if (views.write) views.write.classList.remove('hidden');
+                renderWriteView();
+            } else if (state.stage === 'fold') {
+                if (views.fold) views.fold.classList.remove('hidden');
+            } else if (state.stage === 'ritual') {
+                if (views.ritual) views.ritual.classList.remove('hidden');
+                renderRitualView();
+            } else if (state.stage === 'reveal') {
+                if (views.reveal) views.reveal.classList.remove('hidden');
+                renderRevealView();
+            }
+        }
+
+        /* =========================================================
+           5. STEP 1: WRITE 13 WISHES
+        ========================================================= */
+        function renderWriteView() {
+            const grid = document.getElementById('wishes-grid');
+            if (!grid) return;
+            grid.innerHTML = '';
+
+            for (let i = 0; i < TOTAL_WISHES; i++) {
+                const val = state.wishes[i] || '';
+                const isFilled = val.trim().length > 0;
+
+                const card = document.createElement('div');
+                card.id = `wish-card-${i}`;
+                card.className = `parchment-card rounded-2xl p-4 transition-all duration-200 ${
+                    isFilled ? 'ring-1 ring-amber-500/60' : ''
+                }`;
+
+                const header = document.createElement('div');
+                header.className = 'flex items-center justify-between mb-2';
+
+                const label = document.createElement('label');
+                label.setAttribute('for', `wish-input-${i}`);
+                label.className = 'font-serif text-sm font-bold text-amber-950 flex items-center gap-1.5';
+                label.innerHTML = `<span>📜</span><span>คำอธิษฐานข้อที่ ${i + 1}</span>`;
+
+                const statusDot = document.createElement('span');
+                statusDot.id = `wish-dot-${i}`;
+                statusDot.className = `text-xs font-display px-2 py-0.5 rounded-full ${
+                    isFilled
+                        ? 'bg-emerald-700/15 text-emerald-900'
+                        : 'bg-amber-900/10 text-amber-900/55'
+                }`;
+                statusDot.textContent = isFilled ? 'พร้อมแล้ว' : 'ยังไม่กรอก';
+
+                header.appendChild(label);
+                header.appendChild(statusDot);
+
+                const textarea = document.createElement('textarea');
+                textarea.id = `wish-input-${i}`;
+                textarea.rows = 3;
+                textarea.maxLength = 180;
+                textarea.value = val;
+                textarea.placeholder = `เขียนพรข้อที่ ${i + 1} ที่คุณปรารถนา...`;
+                textarea.className = 'w-full bg-white/45 focus:bg-white/75 rounded-xl p-2.5 text-sm text-amber-950 placeholder:text-amber-900/40 border border-amber-700/20 focus:border-amber-600 focus:outline-none resize-none leading-relaxed transition-colors';
+
+                textarea.addEventListener('input', (e) => {
+                    state.wishes[i] = e.target.value;
+                    const filled = e.target.value.trim().length > 0;
+                    card.classList.remove('ring-2', 'ring-red-500');
+                    card.classList.toggle('ring-1', filled);
+                    card.classList.toggle('ring-amber-500/60', filled);
+                    statusDot.textContent = filled ? 'พร้อมแล้ว' : 'ยังไม่กรอก';
+                    statusDot.className = `text-xs font-display px-2 py-0.5 rounded-full ${
+                        filled
+                            ? 'bg-emerald-700/15 text-emerald-900'
+                            : 'bg-amber-900/10 text-amber-900/55'
+                    }`;
+                    updateWishCount();
+                    saveState();
+                });
+
+                card.appendChild(header);
+                card.appendChild(textarea);
+                grid.appendChild(card);
+            }
+
+            updateWishCount();
+        }
+
+        function updateWishCount() {
+            const countEl = document.getElementById('wish-count');
+            const filledCount = state.wishes.filter((w) => w.trim().length > 0).length;
+            if (countEl) {
+                countEl.textContent = String(filledCount);
+            }
+        }
+
+        function fillSampleWishes() {
+            state.wishes = SAMPLE_WISHES.slice(0, TOTAL_WISHES);
+            saveState();
+            renderWriteView();
+            playSound('fold');
+            showToast('เติมตัวอย่างคำอธิษฐานครบทั้ง 13 ข้อแล้ว');
+        }
+
+        function clearAllWishes() {
+            state.wishes = Array(TOTAL_WISHES).fill('');
+            saveState();
+            renderWriteView();
+            showToast('ล้างคำอธิษฐานทั้งหมดแล้ว');
+        }
+
+        /* =========================================================
+           6. STEP 2: FOLDING & SHUFFLING ANIMATION
+        ========================================================= */
+        function clearFoldTimers() {
+            foldTimers.forEach((id) => clearTimeout(id));
+            foldTimers = [];
+        }
+
+        function startFoldingRitual() {
+            const missingIndices = [];
+            for (let i = 0; i < TOTAL_WISHES; i++) {
+                if (!state.wishes[i] || state.wishes[i].trim().length === 0) {
+                    missingIndices.push(i);
+                }
+            }
+
+            if (missingIndices.length > 0) {
+                missingIndices.forEach((idx) => {
+                    const card = document.getElementById(`wish-card-${idx}`);
+                    if (card) {
+                        card.classList.add('ring-2', 'ring-red-500');
+                    }
+                });
+                const firstCard = document.getElementById(`wish-card-${missingIndices[0]}`);
+                if (firstCard) {
+                    firstCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+                const previewNums = missingIndices.slice(0, 4).map((i) => i + 1).join(', ');
+                const suffix = missingIndices.length > 4 ? '...' : '';
+                showToast(`กรุณากรอกให้ครบทั้ง 13 ข้อ (ยังขาดข้อ ${previewNums}${suffix})`);
+                return;
+            }
+
+            // Build randomized folded paper array (no wish numbers revealed!)
+            const rawPapers = state.wishes.map((text, idx) => ({
+                id: `p-${Date.now()}-${idx}-${Math.random().toString(36).slice(2, 6)}`,
+                text: text.trim(),
+                angle: Math.round((Math.random() - 0.5) * 18)
+            }));
+            state.papers = shuffleArray(rawPapers);
+            state.history = [];
+            state.currentNight = 1;
+            state.lastDestroyedDate = null;
+            state.finalWishText = '';
+            state.stage = 'fold';
+            saveState();
+
+            renderApp();
+            playFoldingSequence();
+        }
+
+        function playFoldingSequence() {
+            clearFoldTimers();
+            const stageEl = document.getElementById('fold-stage');
+            const titleEl = document.getElementById('fold-status-title');
+            const subEl = document.getElementById('fold-status-sub');
+            if (!stageEl) return;
+
+            stageEl.innerHTML = '';
+            if (titleEl) titleEl.textContent = 'กำลังพับและปิดผนึกคำอธิษฐาน...';
+            if (subEl) subEl.textContent = 'เก็บความปรารถนาทั้ง 13 ข้อไว้ในกระดาษพาร์ชเมนต์อย่างทะนุถนอม';
+
+            playSound('fold');
+
+            // Create 13 floating sealed slips
+            for (let i = 0; i < TOTAL_WISHES; i++) {
+                const slip = document.createElement('div');
+                slip.className = 'folded-paper w-24 h-16 rounded-xl flex items-center justify-center absolute transition-all duration-700';
+                slip.style.transform = `translate(${(i - 6) * 8}px, ${(i % 3 - 1) * 12}px) rotate(${(i - 6) * 4}deg)`;
+                slip.style.zIndex = String(i + 1);
+                slip.innerHTML = '<div class="wax-seal w-6 h-6 rounded-full flex items-center justify-center text-amber-100 text-[10px]">❄</div>';
+                stageEl.appendChild(slip);
+            }
+
+            // Phase 2: Wax seal sound + shuffle orbit
+            foldTimers.push(setTimeout(() => {
+                playSound('seal');
+                if (titleEl) titleEl.textContent = 'กำลังสุ่มสลับกระดาษทั้ง 13 แผ่น...';
+                if (subEl) subEl.textContent = 'เพื่อให้เราไม่รู้ว่าคำอธิษฐานข้อไหนอยู่แผ่นใด';
+
+                const slips = stageEl.querySelectorAll('.folded-paper');
+                slips.forEach((slip, idx) => {
+                    const spread = () => `${Math.round((Math.random() - 0.5) * 260)}px`;
+                    const spreadY = () => `${Math.round((Math.random() - 0.5) * 140)}px`;
+                    const rot = () => `${Math.round((Math.random() - 0.5) * 160)}deg`;
+                    slip.style.setProperty('--tx1', spread());
+                    slip.style.setProperty('--ty1', spreadY());
+                    slip.style.setProperty('--r1', rot());
+                    slip.style.setProperty('--tx2', spread());
+                    slip.style.setProperty('--ty2', spreadY());
+                    slip.style.setProperty('--r2', rot());
+                    slip.style.setProperty('--tx3', spread());
+                    slip.style.setProperty('--ty3', spreadY());
+                    slip.style.setProperty('--r3', rot());
+                    slip.style.setProperty('--r4', rot());
+                    slip.style.animationDelay = `${idx * 45}ms`;
+                    slip.classList.add('animate-shuffle');
+                });
+            }, 950));
+
+            // Phase 3: Finish and enter ritual tray
+            foldTimers.push(setTimeout(() => {
+                finishFoldingTransition();
+            }, 3300));
+        }
+
+        function skipFoldingAnimation() {
+            clearFoldTimers();
+            finishFoldingTransition();
+        }
+
+        function finishFoldingTransition() {
+            state.stage = 'ritual';
+            saveState();
+            renderApp();
+            showToast('ปิดผนึกและสลับทั้ง 13 แผ่นลงถาดเรียบร้อยแล้ว');
+        }
+
+        /* =========================================================
+           7. STEP 3: NIGHTS 1 - 12 RITUAL & TRAY
+        ========================================================= */
+        function isLockedInRealMode() {
+            return (
+                state.playMode === 'real' &&
+                state.lastDestroyedDate === getTodayLocalDate() &&
+                state.papers.length > 1
+            );
+        }
+
+        function updateRealLockCountdown() {
+            const el = document.getElementById('real-lock-countdown');
+            if (!el) return;
+            const now = new Date();
+            const tomorrow = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0);
+            const diffMs = Math.max(0, tomorrow - now);
+            const hrs = String(Math.floor(diffMs / 3600000)).padStart(2, '0');
+            const mins = String(Math.floor((diffMs % 3600000) / 60000)).padStart(2, '0');
+            const secs = String(Math.floor((diffMs % 60000) / 1000)).padStart(2, '0');
+
+            el.textContent = `กลับมาหยิบแผ่นถัดไปได้ในอีก ${hrs}:${mins}:${secs} ชั่วโมง (เที่ยงคืนวันถัดไป)`;
+
+            if (diffMs <= 1000) {
+                renderRitualView();
+            }
+        }
+
+        function renderRitualView() {
+            const nightIdx = Math.min(state.currentNight, TOTAL_NIGHTS) - 1;
+            const nightDateLabel = NIGHT_DATES[nightIdx] || '5 ม.ค.';
+            const locked = isLockedInRealMode();
+
+            const badge = document.getElementById('current-night-badge');
+            const remainText = document.getElementById('remaining-count-text');
+            const lockBanner = document.getElementById('real-mode-lock-banner');
+            const heading = document.getElementById('ritual-heading');
+            const subheading = document.getElementById('ritual-subheading');
+            const btnRandom = document.getElementById('btn-pick-random');
+
+            if (badge) {
+                badge.textContent = `คืนที่ ${Math.min(state.currentNight, TOTAL_NIGHTS)} / ${TOTAL_NIGHTS} (${nightDateLabel})`;
+            }
+            if (remainText) {
+                remainText.textContent = `เหลือกระดาษในถาด ${state.papers.length} / ${TOTAL_WISHES} ใบ`;
+            }
+
+            if (lockBanner) {
+                lockBanner.classList.toggle('hidden', !locked);
+            }
+            if (locked) {
+                updateRealLockCountdown();
+                clearInterval(countdownInterval);
+                countdownInterval = setInterval(updateRealLockCountdown, 1000);
+            } else {
+                clearInterval(countdownInterval);
+                countdownInterval = null;
+            }
+
+            if (heading && subheading) {
+                if (locked) {
+                    heading.textContent = 'พักผ่อนอย่างสงบในคืนนี้';
+                    subheading.textContent = `พรที่เหลืออีก ${state.papers.length} ใบกำลังรออยู่ในถาดไม้ข้างเตาผิงไฟ`;
+                } else if (state.papers.length === 2) {
+                    heading.textContent = 'คืนสุดท้ายก่อนเช้าวันประจักษ์!';
+                    subheading.textContent = 'เลือกทำลาย 1 ใบคืนนี้ แล้วใบที่เหลือจะถูกเปิดอ่านในเช้าวันที่ 6 มกราคม';
+                } else {
+                    heading.textContent = 'เลือกหยิบกระดาษ 1 แผ่นจากถาด';
+                    subheading.textContent = 'หลับตาอธิษฐานเบาๆ แล้วแตะเลือกกระดาษ 1 ใบเพื่อนำไปทำลายโดยไม่เปิดดู';
+                }
+            }
+
+            if (btnRandom) {
+                btnRandom.disabled = locked;
+                btnRandom.classList.toggle('opacity-40', locked);
+                btnRandom.classList.toggle('pointer-events-none', locked);
+            }
+
+            // Render 12 candles tracker
+            const tracker = document.getElementById('nights-tracker');
+            if (tracker) {
+                tracker.innerHTML = '';
+                for (let n = 1; n <= TOTAL_NIGHTS; n++) {
+                    const done = n < state.currentNight || state.history.some((h) => h.night === n);
+                    const isCurrent = n === state.currentNight && !done;
+
+                    const cell = document.createElement('div');
+                    cell.className = `rounded-xl py-2 px-1 flex flex-col items-center justify-center border text-[10px] sm:text-xs font-display transition-all ${
+                        done
+                            ? 'bg-amber-900/40 border-amber-500/40 text-amber-300/85'
+                            : isCurrent
+                                ? 'bg-amber-500/20 border-amber-300/75 text-amber-100 shadow-[0_0_12px_rgba(255,180,60,0.3)]'
+                                : 'bg-slate-800/45 border-slate-600/25 text-slate-400'
+                    }`;
+
+                    const candleIcon = document.createElement('div');
+                    candleIcon.className = 'text-base leading-none mb-1';
+                    if (done) {
+                        candleIcon.textContent = '✨';
+                    } else if (isCurrent) {
+                        candleIcon.innerHTML = '<span class="inline-block mini-candle-flame">🕯️</span>';
+                    } else {
+                        candleIcon.innerHTML = '<span class="opacity-35">🕯️</span>';
+                    }
+
+                    const label = document.createElement('span');
+                    label.textContent = NIGHT_DATES[n - 1];
+
+                    cell.appendChild(candleIcon);
+                    cell.appendChild(label);
+                    tracker.appendChild(cell);
+                }
+            }
+
+            // Render folded paper tray
+            const tray = document.getElementById('paper-tray');
+            if (tray) {
+                // Keep subtle decorative corner emojis
+                tray.innerHTML = `
+                    <div class="absolute top-2 left-3 text-xl opacity-45 pointer-events-none">🌿</div>
+                    <div class="absolute bottom-2 right-3 text-xl opacity-45 pointer-events-none">🍒</div>
+                `;
+
+                state.papers.forEach((paper) => {
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.disabled = locked;
+                    btn.setAttribute('aria-label', 'กระดาษคำอธิษฐานที่ปิดผนึกไว้');
+                    btn.className = `folded-paper w-24 h-16 sm:w-28 sm:h-20 rounded-xl flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-amber-300 ${
+                        locked ? 'opacity-55 cursor-not-allowed pointer-events-none' : 'cursor-pointer'
+                    }`;
+                    btn.style.transform = `rotate(${paper.angle || 0}deg)`;
+                    btn.innerHTML = `
+                        <div class="wax-seal w-7 h-7 sm:w-8 sm:h-8 rounded-full flex items-center justify-center text-amber-100 text-xs select-none">
+                            ❄
+                        </div>
+                    `;
+                    btn.addEventListener('click', () => openDestroyModal(paper.id));
+                    tray.appendChild(btn);
+                });
+            }
+
+            // Render past nights history log
+            const historyEl = document.getElementById('history-log');
+            if (historyEl) {
+                historyEl.innerHTML = '';
+                const methodMap = {
+                    burn: { icon: '🔥', label: 'เผาไฟ' },
+                    tear: { icon: '✂️', label: 'ฉีกแล้ว' },
+                    trash: { icon: '🗑️', label: 'ทิ้งแล้ว' }
+                };
+
+                for (let n = 1; n <= TOTAL_NIGHTS; n++) {
+                    const record = state.history.find((h) => h.night === n);
+                    const box = document.createElement('div');
+                    box.className = `rounded-xl p-2 border text-xs font-display ${
+                        record
+                            ? 'bg-amber-950/55 border-amber-500/35 text-amber-100'
+                            : 'bg-slate-800/35 border-slate-700/35 text-slate-500'
+                    }`;
+
+                    if (record) {
+                        const info = methodMap[record.method] || { icon: '✨', label: 'ทำลายแล้ว' };
+                        box.innerHTML = `
+                            <div class="text-base leading-none mb-1">${info.icon}</div>
+                            <div class="text-[11px] font-medium text-amber-200">คืน ${n}</div>
+                            <div class="text-[10px] text-amber-100/60">${info.label}</div>
+                        `;
+                    } else {
+                        box.innerHTML = `
+                            <div class="text-base leading-none mb-1 opacity-30">•</div>
+                            <div class="text-[11px]">คืน ${n}</div>
+                            <div class="text-[10px] opacity-70">${NIGHT_DATES[n - 1]}</div>
+                        `;
+                    }
+                    historyEl.appendChild(box);
+                }
+            }
+        }
+
+        function pickRandomPaper() {
+            if (isLockedInRealMode()) {
+                showToast('คืนนี้ทำพิธีเรียบร้อยแล้ว กลับมาใหม่ในคืนถัดไปนะ');
+                return;
+            }
+            if (state.papers.length <= 1) return;
+            const randomIndex = Math.floor(Math.random() * state.papers.length);
+            openDestroyModal(state.papers[randomIndex].id);
+        }
+
+        /* =========================================================
+           8. DESTRUCTION MODAL & ANIMATIONS
+        ========================================================= */
+        function openDestroyModal(paperId) {
+            if (isLockedInRealMode() || isDestroying) return;
+            selectedPaperId = paperId;
+
+            const overlay = document.getElementById('destroy-overlay');
+            const choicePanel = document.getElementById('destroy-choice-panel');
+            const animPanel = document.getElementById('destroy-anim-panel');
+            const donePanel = document.getElementById('destroy-done-panel');
+
+            if (choicePanel) choicePanel.classList.remove('hidden');
+            if (animPanel) animPanel.classList.add('hidden');
+            if (donePanel) donePanel.classList.add('hidden');
+            if (overlay) overlay.classList.remove('hidden');
+
+            playSound('fold');
+        }
+
+        function cancelSelection() {
+            if (isDestroying) return;
+            selectedPaperId = null;
+            const overlay = document.getElementById('destroy-overlay');
+            if (overlay) overlay.classList.add('hidden');
+        }
+
+        function executeDestruction(method) {
+            if (!selectedPaperId || isDestroying) return;
+            const targetIdx = state.papers.findIndex((p) => p.id === selectedPaperId);
+            if (targetIdx === -1) return;
+
+            isDestroying = true;
+            const completedNight = state.currentNight;
+            const completedDate = NIGHT_DATES[completedNight - 1] || '5 ม.ค.';
+
+            const choicePanel = document.getElementById('destroy-choice-panel');
+            const animPanel = document.getElementById('destroy-anim-panel');
+            const donePanel = document.getElementById('destroy-done-panel');
+            const labelEl = document.getElementById('destroy-anim-label');
+            const stageEl = document.getElementById('destroy-stage');
+
+            if (choicePanel) choicePanel.classList.add('hidden');
+            if (animPanel) animPanel.classList.remove('hidden');
+            if (donePanel) donePanel.classList.add('hidden');
+
+            if (stageEl) stageEl.innerHTML = '';
+            let animDuration = 2000;
+
+            if (method === 'burn') {
+                if (labelEl) labelEl.textContent = 'กำลังเผาคำอธิษฐานส่งขึ้นสู่เปลวไฟ...';
+                playSound('burn');
+                spawnBurst('fire', window.innerWidth / 2, window.innerHeight * 0.56, 36);
+                animDuration = 2250;
+
+                if (stageEl) {
+                    stageEl.innerHTML = `
+                        <div class="relative flex flex-col items-center justify-end w-full h-full">
+                            <div class="folded-paper anim-burn w-36 h-24 rounded-xl flex items-center justify-center z-10 mb-14">
+                                <div class="wax-seal w-9 h-9 rounded-full flex items-center justify-center text-amber-100 text-xs">❄</div>
+                            </div>
+                            <svg viewBox="0 0 220 90" class="w-56 h-24 absolute bottom-0 left-1/2 -translate-x-1/2 drop-shadow-[0_0_20px_rgba(255,107,26,0.6)]">
+                                <ellipse cx="110" cy="78" rx="75" ry="11" fill="#ff4500" opacity="0.65"/>
+                                <g class="flame-left"><path d="M80 78 Q68 42 86 24 Q96 46 93 78 Z" fill="#ff5e13"/></g>
+                                <g class="flame-right"><path d="M140 78 Q152 40 132 22 Q122 46 127 78 Z" fill="#ff5500"/></g>
+                                <g class="flame-main">
+                                    <path d="M90 78 Q82 32 110 8 Q138 32 130 78 Z" fill="#ff6a14"/>
+                                    <path d="M98 78 Q94 46 110 26 Q126 46 122 78 Z" fill="#ffbe3b"/>
+                                    <path d="M104 78 Q103 58 110 44 Q117 58 116 78 Z" fill="#fff3b0"/>
+                                </g>
+                            </svg>
+                        </div>
+                    `;
+                }
+            } else if (method === 'tear') {
+                if (labelEl) labelEl.textContent = 'กำลังฉีกกระดาษปล่อยวางสู่สายลม...';
+                playSound('tear');
+                animDuration = 1650;
+
+                if (stageEl) {
+                    const scrapsHtml = Array.from({ length: 8 }, (_, i) => {
+                        const sx = `${Math.round((Math.random() - 0.5) * 260)}px`;
+                        const sy = `${100 + Math.round(Math.random() * 120)}px`;
+                        const sr = `${Math.round((Math.random() - 0.5) * 240)}deg`;
+                        return `<div class="anim-scrap absolute w-6 h-5 rounded-sm bg-[#ebd6b0] border border-[#c9a672]" style="--sx:${sx}; --sy:${sy}; --sr:${sr}; animation-delay:${i * 55}ms"></div>`;
+                    }).join('');
+
+                    stageEl.innerHTML = `
+                        <div class="relative flex items-center justify-center w-full h-full">
+                            <div class="folded-paper anim-tear-left w-20 h-24 rounded-l-xl flex items-center justify-end pr-1" style="clip-path: polygon(0 0, 100% 0, 86% 25%, 100% 50%, 84% 75%, 100% 100%, 0 100%);"></div>
+                            <div class="folded-paper anim-tear-right w-20 h-24 rounded-r-xl flex items-center justify-start pl-1" style="clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 16% 75%, 0 50%, 14% 25%);"></div>
+                            ${scrapsHtml}
+                        </div>
+                    `;
+                }
+            } else {
+                if (labelEl) labelEl.textContent = 'กำลังขยำและทิ้งลงถัง...';
+                playSound('trash');
+                animDuration = 1750;
+
+                if (stageEl) {
+                    stageEl.innerHTML = `
+                        <div class="relative w-full h-full flex items-center justify-center">
+                            <div id="crumple-ball" class="folded-paper anim-crumple w-32 h-24 rounded-xl flex items-center justify-center">
+                                <div class="wax-seal w-7 h-7 rounded-full flex items-center justify-center text-amber-100 text-[10px]">❄</div>
+                            </div>
+                            <div id="trash-bin-icon" class="absolute right-8 bottom-3 text-6xl drop-shadow-xl">🗑️</div>
+                        </div>
+                    `;
+                    setTimeout(() => {
+                        const ball = document.getElementById('crumple-ball');
+                        const bin = document.getElementById('trash-bin-icon');
+                        if (ball) {
+                            ball.classList.remove('anim-crumple');
+                            ball.classList.add('anim-toss');
+                        }
+                        if (bin) {
+                            setTimeout(() => bin.classList.add('anim-bin-shake'), 720);
+                        }
+                    }, 620);
+                }
+            }
+
+            // Persist destruction immediately so refreshing mid-celebration stays consistent
+            state.papers.splice(targetIdx, 1);
+            state.history.push({
+                night: completedNight,
+                date: completedDate,
+                method: method
+            });
+            state.lastDestroyedDate = getTodayLocalDate();
+
+            const isFinalNightComplete = state.papers.length === 1;
+            if (isFinalNightComplete) {
+                state.finalWishText = state.papers[0].text;
+                state.stage = 'reveal';
+                state.currentNight = TOTAL_WISHES;
+            } else {
+                state.currentNight = Math.min(TOTAL_NIGHTS, state.currentNight + 1);
+            }
+            saveState();
+
+            setTimeout(() => {
+                if (animPanel) animPanel.classList.add('hidden');
+                if (donePanel) {
+                    donePanel.classList.remove('hidden');
+                    const doneTitle = document.getElementById('destroy-done-title');
+                    const doneBtn = donePanel.querySelector('button');
+                    if (doneTitle) {
+                        doneTitle.textContent = isFinalNightComplete
+                            ? 'ครบทั้ง 12 คืนศักดิ์สิทธิ์แล้ว!'
+                            : `คืนที่ ${completedNight} เสร็จสิ้น...`;
+                    }
+                    if (doneBtn) {
+                        doneBtn.textContent = isFinalNightComplete
+                            ? 'เปิดคำอธิษฐานใบที่ 13 (6 ม.ค.) →'
+                            : 'ไปสู่คืนถัดไป →';
+                    }
+                }
+                isDestroying = false;
+                selectedPaperId = null;
+            }, animDuration);
+        }
+
+        function finishNightAndContinue() {
+            const overlay = document.getElementById('destroy-overlay');
+            if (overlay) overlay.classList.add('hidden');
+
+            renderApp();
+
+            if (state.stage === 'reveal') {
+                playSound('reveal');
+                spawnBurst('gold', window.innerWidth * 0.5, window.innerHeight * 0.35, 55);
+                setTimeout(() => {
+                    spawnBurst('gold', window.innerWidth * 0.3, window.innerHeight * 0.45, 32);
+                    spawnBurst('gold', window.innerWidth * 0.7, window.innerHeight * 0.45, 32);
+                }, 420);
+            }
+        }
+
+        /* =========================================================
+           9. STEP 4: FINAL WISH (13th PAPER) REVEAL & PNG EXPORT
+        ========================================================= */
+        function renderRevealView() {
+            const wishTextEl = document.getElementById('final-wish-text');
+            if (wishTextEl) {
+                wishTextEl.textContent = `“${state.finalWishText}”`;
+            }
+
+            // Re-trigger unfold animation cleanly
+            const card = document.getElementById('final-wish-card');
+            if (card) {
+                card.classList.remove('anim-unfold');
+                void card.offsetWidth;
+                card.classList.add('anim-unfold');
+            }
+        }
+
+        /**
+         * Split Thai / multilingual text into nicely wrapped canvas lines.
+         */
+        function wrapTextForCanvas(ctx, text, maxWidth) {
+            let tokens = [];
+            if (typeof Intl !== 'undefined' && Intl.Segmenter) {
+                const segmenter = new Intl.Segmenter('th', { granularity: 'word' });
+                tokens = Array.from(segmenter.segment(text), (s) => s.segment);
+            } else {
+                tokens = Array.from(text);
+            }
+
+            const lines = [];
+            let currentLine = '';
+
+            for (const token of tokens) {
+                if (token === '\n') {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                    continue;
+                }
+                const testLine = currentLine + token;
+                if (ctx.measureText(testLine).width > maxWidth && currentLine.length > 0) {
+                    lines.push(currentLine.trim());
+                    currentLine = token.trimStart();
+                } else {
+                    currentLine = testLine;
+                }
+            }
+            if (currentLine.trim().length > 0) {
+                lines.push(currentLine.trim());
+            }
+            return lines;
+        }
+
+        function downloadWishCard() {
+            const exportCanvas = document.getElementById('exportCardCanvas');
+            if (!exportCanvas) return;
+            const c = exportCanvas.getContext('2d');
+            const W = exportCanvas.width;
+            const H = exportCanvas.height;
+
+            try {
+                // Warm winter midnight background gradient
+                const bg = c.createLinearGradient(0, 0, 0, H);
+                bg.addColorStop(0, '#070b14');
+                bg.addColorStop(0.55, '#131d33');
+                bg.addColorStop(1, '#2b160d');
+                c.fillStyle = bg;
+                c.fillRect(0, 0, W, H);
+
+                // Warm fireplace glow from bottom
+                const glow = c.createRadialGradient(W / 2, H - 80, 40, W / 2, H - 80, 560);
+                glow.addColorStop(0, 'rgba(255, 130, 35, 0.32)');
+                glow.addColorStop(1, 'rgba(255, 130, 35, 0)');
+                c.fillStyle = glow;
+                c.fillRect(0, 0, W, H);
+
+                // Subtle stars & snowflakes
+                for (let i = 0; i < 65; i++) {
+                    c.beginPath();
+                    c.arc(Math.random() * W, Math.random() * (H * 0.72), 1.5 + Math.random() * 2.5, 0, Math.PI * 2);
+                    c.fillStyle = `rgba(255, 240, 200, ${0.15 + Math.random() * 0.5})`;
+                    c.fill();
+                }
+
+                // Parchment center card
+                const padX = 95;
+                const padY = 175;
+                const cardW = W - padX * 2;
+                const cardH = H - padY * 2 - 40;
+                const cardGrad = c.createLinearGradient(padX, padY, padX + cardW, padY + cardH);
+                cardGrad.addColorStop(0, '#fbf3e4');
+                cardGrad.addColorStop(0.55, '#f1e1c2');
+                cardGrad.addColorStop(1, '#e6cfa6');
+
+                c.save();
+                c.shadowColor = 'rgba(255, 175, 65, 0.35)';
+                c.shadowBlur = 45;
+                roundRectPath(c, padX, padY, cardW, cardH, 38);
+                c.fillStyle = cardGrad;
+                c.fill();
+                c.restore();
+
+                // Ornamental double borders
+                roundRectPath(c, padX, padY, cardW, cardH, 38);
+                c.strokeStyle = 'rgba(180, 120, 45, 0.75)';
+                c.lineWidth = 5;
+                c.stroke();
+
+                roundRectPath(c, padX + 24, padY + 24, cardW - 48, cardH - 48, 24);
+                c.strokeStyle = 'rgba(180, 120, 45, 0.35)';
+                c.lineWidth = 2;
+                c.stroke();
+
+                // Corner stars
+                c.fillStyle = 'rgba(160, 100, 35, 0.45)';
+                c.font = '32px "Noto Serif Thai", serif';
+                c.textAlign = 'center';
+                c.fillText('✦', padX + 56, padY + 72);
+                c.fillText('✦', padX + cardW - 56, padY + 72);
+                c.fillText('✦', padX + 56, padY + cardH - 48);
+                c.fillText('✦', padX + cardW - 56, padY + cardH - 48);
+
+                // Top header inside canvas
+                c.fillStyle = '#fde68a';
+                c.font = '600 34px "Noto Serif Thai", serif';
+                c.fillText('12 คืนศักดิ์สิทธิ์แห่งคริสต์มาส', W / 2, 95);
+                c.fillStyle = 'rgba(253, 230, 138, 0.72)';
+                c.font = '400 22px "Prompt", sans-serif';
+                c.fillText('เช้าวันประจักษ์ • 6 มกราคม', W / 2, 135);
+
+                // Card subtitle
+                c.fillStyle = 'rgba(120, 68, 24, 0.78)';
+                c.font = '500 26px "Prompt", sans-serif';
+                c.fillText('คำอธิษฐานข้อสุดท้ายที่เหลืออยู่ (ใบที่ 13)', W / 2, padY + 115);
+
+                // Divider line
+                c.strokeStyle = 'rgba(146, 92, 34, 0.35)';
+                c.lineWidth = 2;
+                c.beginPath();
+                c.moveTo(W / 2 - 90, padY + 150);
+                c.lineTo(W / 2 + 90, padY + 150);
+                c.stroke();
+
+                // Wrapped main wish quote
+                c.fillStyle = '#2c1507';
+                c.font = '700 46px "Noto Serif Thai", serif';
+                const wishLines = wrapTextForCanvas(c, `“${state.finalWishText}”`, cardW - 150);
+                const lineHeight = 72;
+                const totalTextH = wishLines.length * lineHeight;
+                const startY = padY + cardH / 2 - totalTextH / 2 + 30;
+                wishLines.forEach((line, idx) => {
+                    c.fillText(line, W / 2, startY + idx * lineHeight);
+                });
+
+                // Bottom quote inside card
+                c.strokeStyle = 'rgba(146, 92, 34, 0.35)';
+                c.beginPath();
+                c.moveTo(W / 2 - 90, padY + cardH - 220);
+                c.lineTo(W / 2 + 90, padY + cardH - 220);
+                c.stroke();
+
+                c.fillStyle = 'rgba(90, 48, 18, 0.82)';
+                c.font = '400 24px "Sarabun", sans-serif';
+                const footLines = wrapTextForCanvas(
+                    c,
+                    'นี่คือพรข้อเดียวที่คุณต้องลงมือทำให้สำเร็จด้วยตัวคุณเอง ส่วนอีก 12 ข้อที่ได้ส่งมอบให้ค่ำคืนศักดิ์สิทธิ์ไปแล้ว ขอให้จักรวาลและปาฏิหาริย์ดูแล',
+                    cardW - 170
+                );
+                footLines.forEach((line, idx) => {
+                    c.fillText(line, W / 2, padY + cardH - 165 + idx * 38);
+                });
+
+                // Creator watermark & Gemini Neon credit at bottom
+                c.fillStyle = 'rgba(253, 230, 138, 0.88)';
+                c.font = '500 24px "Prompt", sans-serif';
+                c.fillText('เครดิตผู้สร้าง • Ig : c0mmonbird_', W / 2, H - 102);
+
+                c.save();
+                c.shadowColor = 'rgba(56, 189, 248, 0.9)';
+                c.shadowBlur = 18;
+                c.fillStyle = '#e0f2fe';
+                c.font = '500 22px "Prompt", sans-serif';
+                c.fillText('✦ Power by gemini Neon', W / 2, H - 62);
+                c.restore();
+
+                const link = document.createElement('a');
+                link.download = 'holy-nights-13th-wish.png';
+                link.href = exportCanvas.toDataURL('image/png');
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+
+                showToast('บันทึกการ์ดคำอธิษฐาน (PNG) เรียบร้อยแล้ว');
+            } catch (err) {
+                console.error('ไม่สามารถสร้างการ์ด PNG ได้:', err);
+                showToast('เกิดข้อผิดพลาดในการสร้างรูปภาพ กรุณาลองอีกครั้ง');
+            }
+        }
+
+        function roundRectPath(ctx, x, y, w, h, r) {
+            ctx.beginPath();
+            ctx.moveTo(x + r, y);
+            ctx.arcTo(x + w, y, x + w, y + h, r);
+            ctx.arcTo(x + w, y + h, x, y + h, r);
+            ctx.arcTo(x, y + h, x, y, r);
+            ctx.arcTo(x, y, x + w, y, r);
+            ctx.closePath();
+        }
+
+        /* =========================================================
+           10. RESET CONFIRMATION MODAL
+        ========================================================= */
+        function openConfirmReset() {
+            const modal = document.getElementById('confirm-modal');
+            if (modal) modal.classList.remove('hidden');
+        }
+
+        function closeConfirmReset() {
+            const modal = document.getElementById('confirm-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        function confirmResetRitual() {
+            closeConfirmReset();
+            clearFoldTimers();
+            clearInterval(countdownInterval);
+            countdownInterval = null;
+            selectedPaperId = null;
+            isDestroying = false;
+
+            const overlay = document.getElementById('destroy-overlay');
+            if (overlay) overlay.classList.add('hidden');
+
+            state = {
+                stage: 'write',
+                wishes: Array(TOTAL_WISHES).fill(''),
+                papers: [],
+                history: [],
+                currentNight: 1,
+                playMode: state.playMode,
+                lastDestroyedDate: null,
+                soundEnabled: state.soundEnabled,
+                finalWishText: ''
+            };
+            saveState();
+            renderApp();
+            showToast('รีเซ็ตพิธีกรรมเรียบร้อย เริ่มเขียนพรใหม่ทั้ง 13 ข้อได้เลย');
+        }
+
+        /* =========================================================
+           11. INITIALIZATION
+        ========================================================= */
+        window.addEventListener('resize', resizeCanvas);
+        window.onload = function () {
+            loadState();
+            initAtmosphere();
+            animateAtmosphere();
+            renderApp();
+            initBgmPlayer();
+        };
+    </script>
+</body>
+</html>
